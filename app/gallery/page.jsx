@@ -4,9 +4,28 @@ import Link from 'next/link';
 import { FaArrowRightLong } from 'react-icons/fa6';
 
 export const metadata = {
-  title: "Latvia Student Life | Gallery of Student Experiences & Campus Life",
-  description: "Explore Latvia Student Life through our gallery featuring university campuses, student events, cultural experiences, accommodation, and daily life in Latvia.",
-  keywords: ["Latvia Student Life", "Study in Latvia", "Student Life in Latvia", "Latvia University Campus", "International Students in Latvia", "Study Abroad Latvia", "Latvia Student Experience", "Latvia Education", "Student Gallery Latvia"],
+  title: "Student Life in Latvia | International Student Gallery",
+  description: "Explore student life in Latvia through real photos and memorable experiences. Discover university campuses, student activities, cultural events, and international student life.",
+  keywords: [
+      "student life in Latvia",
+      "life in Latvia for international students",
+      "international students in Latvia",
+      "Indian students in Latvia",
+      "study in Latvia gallery",
+      "Latvia student experiences",
+      "Latvia university life",
+      "Latvia campus life",
+      "student activities in Latvia",
+      "Latvia university campus",
+      "Indian student experiences in Latvia",
+      "student life in Europe",
+      "Latvia cultural activities",
+      "studying in Latvia for Indian students",
+      "Latvia study abroad experience",
+      "international student experiences",
+      "Latvia student community",
+      "student journey in Latvia"
+  ],
   alternates: {
     canonical: "https://www.studyinLatvia.in/gallery"
   },
@@ -17,9 +36,9 @@ export const metadata = {
   openGraph: {
   type: "website",
   title:
-    "Latvia Student Life | Gallery of Student Experiences & Campus Life",
+    "Student Life in Latvia | International Student Gallery",
   description:
-    "Explore Latvia Student Life through our gallery featuring university campuses, student events, cultural experiences, accommodation, and daily life in Latvia.",
+    "Explore student life in Latvia through real photos and memorable experiences. Discover university campuses, student activities, cultural events, and international student life.",
   url: "https://www.studyinLatvia.in/gallery/",
   siteName: "Study in Latvia Centre",
   images: [
@@ -35,9 +54,9 @@ export const metadata = {
 twitter: {
   card: "summary_large_image",
   title:
-    "Latvia Student Life | Gallery of Student Experiences & Campus Life",
+    "Student Life in Latvia | International Student Gallery",
   description:
-    "Explore Latvia Student Life through our gallery featuring university campuses, student events, cultural experiences, accommodation, and daily life in Latvia.",
+    "Explore student life in Latvia through real photos and memorable experiences. Discover university campuses, student activities, cultural events, and international student life.",
   images: [
     "https://www.studyinLatvia.in/images/logos/logo.png",
   ],
@@ -65,9 +84,9 @@ const page = () => {
           "https://www.studyinLatvia.in/gallery/collectionpage",
         "url": "https://www.studyinLatvia.in/gallery/",
         "name":
-          "Student Success Stories & Video Reviews",
+          "Student Life in Latvia | International Student Gallery",
         "description":
-          "A gallery of student success stories and video reviews."
+          "Explore student life in Latvia through real photos and memorable experiences. Discover university campuses, student activities, cultural events, and international student life."
       },
       {
         "@type": "ImageGallery",
@@ -83,7 +102,7 @@ const page = () => {
         "@id":
           "https://www.studyinLatvia.in/gallery/#video1",
         "name":
-          "Student Video Review - Study in Latvia",
+          "Student Life in Latvia | International Student Gallery",
         "description":
           "Student shares their experience studying in Latvia.",
         "thumbnailUrl":

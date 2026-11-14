@@ -7,9 +7,28 @@ import { FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
 import Image from 'next/image';
 
 export const metadata = {
-  title: "Study in Latvia Consultants | Expert Education Advice",
-  description: "Connect with trusted Study in Latvia Consultants for expert guidance on admissions, student visas, scholarships, and university selection. Contact our team today",
-  keywords: ["Study in Latvia Consultants", "Latvia Education Consultants", "Study in Latvia", "Latvia Student Visa Consultants", "Latvia Universities", "Study Abroad Consultants", "Latvia Admission Consultants", "Study in Europe", "Latvia Education", "Overseas Education Consultants", "Latvia Student Visa", "Latvia Universities for Indian Students"],
+  title: "Contact Us | Study in Latvia Consultants & Experts",
+  description: "Contact our study in Latvia experts for personalised guidance on university admissions, eligibility, tuition fees, scholarships and student visa assistance for Indian students.",
+  keywords: [
+      "contact study in Latvia consultants",
+      "study in Latvia consultants",
+      "Latvia study abroad consultants",
+      "Latvia education consultants",
+      "study in Latvia for Indian students",
+      "Latvia university admission guidance",
+      "Latvia student visa consultants",
+      "Latvia study visa assistance",
+      "Latvia admission consultants in India",
+      "study abroad counselling for Latvia",
+      "Latvia university application assistance",
+      "Latvia education consultancy",
+      "Latvia study abroad guidance",
+      "overseas education consultants",
+      "Latvia study visa guidance",
+      "study in Latvia expert advice",
+      "Latvia university counselling",
+      "Latvia admission enquiry"
+  ],
   alternates: {
     canonical: "https://www.studyinLatvia.in/contact"
   },
@@ -20,9 +39,9 @@ export const metadata = {
    openGraph: {
     type: "website",
     title:
-      "Study in Latvia Consultants | Expert Education Advice",
+      "Contact Us | Study in Latvia Consultants & Experts",
     description:
-      "Connect with trusted Study in Latvia Consultants for expert guidance on admissions, student visas, scholarships, and university selection. Contact our team today",
+      "Contact our study in Latvia experts for personalised guidance on university admissions, eligibility, tuition fees, scholarships and student visa assistance for Indian students.",
     url: "https://www.studyinLatvia.in/contact/",
     siteName: "Study in Latvia Centre",
     images: [
@@ -37,9 +56,9 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Study in Latvia Consultants | Expert Education Advice",
+      "Contact Us | Study in Latvia Consultants & Experts",
     description:
-      "Connect with trusted Study in Latvia Consultants for expert guidance on admissions, student visas, scholarships, and university selection. Contact our team today",
+      "Contact our study in Latvia experts for personalised guidance on university admissions, eligibility, tuition fees, scholarships and student visa assistance for Indian students.",
     images: [
       "https://www.studyinLatvia.in/assets/images/contact/our-expert.webp",
     ],
@@ -82,9 +101,9 @@ const page = () => {
         "@id":
           "https://www.studyinLatvia.in/contact/#contactpage",
         url: "https://www.studyinLatvia.in/contact/",
-        name: "Contact Study in Latvia Centre",
+        name: "Contact Us | Study in Latvia Consultants & Experts",
         description:
-          "Contact page for students seeking guidance on Latvia university admissions, scholarships, student visas, and study abroad counselling.",
+          "Contact our study in Latvia experts for personalised guidance on university admissions, eligibility, tuition fees, scholarships and student visa assistance for Indian students.",
         isPartOf: {
           "@id": "https://www.studyinLatvia.in/#website",
         },

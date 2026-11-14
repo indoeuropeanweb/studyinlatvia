@@ -13,9 +13,28 @@ import Link from 'next/link';
 import { FaArrowRightLong } from 'react-icons/fa6';
 
 export const metadata = {
-  title: "Study in Latvia Consultants: Get Expert Education Advice",
-  description: "Study in Latvia consultants help you pick the best course. We handle your visa, Living and university apply. meet our expert to Guide You",
-  keywords: ["Study In Latvia Consultants", "Latvia Education Consultants", "Study Abroad Consultants", "Latvia Student Visa Consultant", "Study In Latvia", "Latvia Universities", "Latvia Admission Consultants", "Overseas Education Consultants", "Study In Europe", "Latvia Scholarships", "Latvia Student Visa", "Study Abroad in Latvia", "Latvia University Admission", "Higher Education in Latvia", "Latvia Consultants India"],
+  title: "About Us | Trusted Study in Latvia Consultants",
+  description: "Get to know our study abroad experts helping Indian students study in Latvia. Discover our university admission guidance, student visa assistance and personalised support.",
+  keywords: [
+      "study in Latvia consultants",
+      "Latvia study abroad consultants",
+      "study in Latvia consultancy",
+      "Latvia education consultants",
+      "study abroad consultants for Latvia",
+      "Latvia university admission consultants",
+      "Latvia student visa consultants",
+      "study in Latvia for Indian students",
+      "overseas education consultants for Latvia",
+      "Latvia admission guidance",
+      "Latvia study visa guidance",
+      "Latvia education consultancy in India",
+      "international education consultants",
+      "Latvia university application assistance",
+      "study abroad guidance for Indian students",
+      "Latvia higher education guidance",
+      "trusted study abroad consultants",
+      "about study in Latvia consultants"
+  ],
   alternates: {
     canonical: "https://www.studyinLatvia.in/about"
   },
@@ -26,7 +45,7 @@ export const metadata = {
    openGraph: {
     type: "website",
     title:
-      "Study in Latvia Consultants: Get Expert Education Advice",
+      "About Us | Trusted Study in Latvia Consultants",
     description:
       "Study in Latvia consultants help you pick the best course. We handle your visa, Living and university apply. meet our expert to Guide You",
     url: "https://www.studyinLatvia.in/about/",
@@ -44,9 +63,9 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Study in Latvia Consultants: Get Expert Education Advice",
+      "About Us | Trusted Study in Latvia Consultants",
     description:
-      "Study in Latvia consultants help you pick the best course. We handle your visa, Living and university apply. meet our expert to Guide You",
+      "Get to know our study abroad experts helping Indian students study in Latvia. Discover our university admission guidance, student visa assistance and personalised support.",
     images: [
       "https://www.studyinLatvia.in/images/contact/our-expert.webp",
     ],
@@ -68,7 +87,7 @@ const page = () => {
           "url": "https://www.studyinLatvia.in/images/logos/logo.png"
         },
         "description":
-          "Study in Latvia consultants help you pick the best course. We handle your visa, Living and university apply. meet our expert to Guide You"
+          "Get to know our study abroad experts helping Indian students study in Latvia. Discover our university admission guidance, student visa assistance and personalised support."
       },
       {
         "@type": "WebSite",
@@ -83,9 +102,9 @@ const page = () => {
         "url":
           "https://www.studyinLatvia.in/about/",
         "name":
-          "About Us - Study in Latvia Centre",
+          "About Us | Trusted Study in Latvia Consultants",
         "description":
-          "Study in Latvia consultants help you pick the best course. We handle your visa, Living and university apply. meet our expert to Guide You",
+          "Get to know our study abroad experts helping Indian students study in Latvia. Discover our university admission guidance, student visa assistance and personalised support.",
         "isPartOf": {
           "@id":
             "https://www.studyinLatvia.in/#website"
@@ -112,7 +131,7 @@ const page = () => {
           "name": "India"
         },
         "description":
-          "Counselling, university selection, application support, scholarship guidance and visa assistance."
+          "Get to know our study abroad experts helping Indian students study in Latvia. Discover our university admission guidance, student visa assistance and personalised support."
       },
       {
         "@type": "FAQPage",

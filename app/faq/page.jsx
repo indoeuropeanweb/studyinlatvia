@@ -4,21 +4,28 @@ import Link from 'next/link';
 import { FaArrowRightLong } from 'react-icons/fa6';
 
 export const metadata = {
-  title: "Study in Latvia Consultant: Expert FAQ Guide for Indian Students",
-  description: "Get clear facts from a study in Latvia consultant. Our FAQ helps Indian students with costs, permits, and top university. See how to move to Latvia now.",
+  title: "Study in Latvia FAQs | Admission, Visa & Fees Guide",
+  description: "Find answers to frequently asked questions about studying in Latvia. Explore university admissions, eligibility, tuition fees, scholarships, student visas and more.",
   keywords: [
-      "Study In Latvia Consultants",
-      "Latvia Study Consultants",
-      "Study In Latvia",
-      "Latvia Education Consultants",
-      "Latvia Student Visa Consultants",
-      "Study Abroad Consultants",
-      "Latvia Universities",
-      "Study In Latvia For Indian Students",
-      "Latvia Admission Consultants",
-      "Latvia Scholarships",
-      "Latvia Student Visa",
-      "Study In Europe Consultants"
+      "study in Latvia FAQs",
+      "frequently asked questions about studying in Latvia",
+      "study in Latvia for Indian students",
+      "Latvia student visa FAQs",
+      "Latvia university admission requirements",
+      "study in Latvia eligibility",
+      "Latvia tuition fees for international students",
+      "Latvia scholarships for Indian students",
+      "Latvia student visa requirements",
+      "Latvia university application process",
+      "study in Latvia without IELTS",
+      "Latvia student visa process from India",
+      "cost of studying in Latvia",
+      "Latvia universities for international students",
+      "Latvia study abroad guide",
+      "higher education in Latvia",
+      "Latvia student accommodation",
+      "living expenses in Latvia for students",
+      "Latvia admission process for Indian students"
   ],
   alternates: {
     canonical: "https://www.studyinLatvia.in/faq"
@@ -30,9 +37,9 @@ export const metadata = {
    openGraph: {
     type: "website",
     title:
-      "Study in Latvia Consultant: Expert FAQ Guide for Indian Students",
+      "Study in Latvia FAQs | Admission, Visa & Fees Guide",
     description:
-      "Get clear facts from a study in Latvia consultant. Our FAQ helps Indian students with costs, permits, and top university. See how to move to Latvia now.",
+      "Find answers to frequently asked questions about studying in Latvia. Explore university admissions, eligibility, tuition fees, scholarships, student visas and more.",
     url: "https://www.studyinLatvia.in/faq",
     siteName: "Study in Latvia Centre",
     images: [
@@ -48,9 +55,9 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Study in Latvia Consultant: Expert FAQ Guide for Indian Students",
+      "Study in Latvia FAQs | Admission, Visa & Fees Guide",
     description:
-      "Get clear facts from a study in Latvia consultant. Our FAQ helps Indian students with costs, permits, and top university. See how to move to Latvia now.",
+      "Find answers to frequently asked questions about studying in Latvia. Explore university admissions, eligibility, tuition fees, scholarships, student visas and more.",
     images: [
       "https://www.studyinLatvia.in/images/logos/logo.png",
     ],
