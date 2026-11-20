@@ -228,7 +228,10 @@ const page = () => {
                       <p className="text-base font-inter mt-3">Scholarships in Latvia provide valuable financial assistance for students who want to <Link className="font-semibold hover:underline" href='https://indoeuropean.in/destinations/study-in-europe'>study in
                         Europe</Link> while managing educational expenses effectively. By researching available funding
                         opportunities and preparing strong applications, students can make their study abroad journey
-                        more accessible and rewarding.</p>
+                        more accessible and rewarding.
+                        <br />
+                        Students can discover <Link className="font-semibold hover:underline" href="/living">Living in Latvia</Link>, comprising affordable accommodation, student-friendly living expenses, lifestyle and job prospects in addition to scholarship prospects whilst studying higher education in Europe.
+                        </p>
                   </div>
                 </div>
           <div className='mt-5 flex justify-end items-center'>

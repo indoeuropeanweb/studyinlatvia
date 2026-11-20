@@ -354,7 +354,7 @@ const schema = {
              <ul className="mt-4 space-y-2">
                <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Internationally recognised European degrees</li>
                <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Affordable tuition fees and living costs</li>
-               <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;English-taught <Link className="font-semibold hover:underline" href='/study/programme'>Bachelor's and Master's programmes in Latvia</Link></li>
+               <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;English-taught <Link className="font-semibold hover:underline" href='/study/programmes'>Bachelor's and Master's programmes in Latvia</Link></li>
                <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Modern campuses and research facilities</li>
                <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Industry-oriented learning approach</li>
                <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Multicultural student environment</li>

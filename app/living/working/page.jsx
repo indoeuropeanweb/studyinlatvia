@@ -133,7 +133,7 @@ const page = () => {
             </div>
             <div className='mt-5'>
                <h4 className='text-xl md:text-2xl font-roboto'>Benefits of Working While Studying</h4>
-               <ul className='space-y-3'>
+               <ul className='space-y-3 mt-5'>
                 <li>
                   <h5 className='text-lg md:text-xl font-roboto'>Gain Practical Experience</h5>
                   <p className='text-base font-inter mt-3'>Working alongside studies allows students to apply their academic knowledge in real-world

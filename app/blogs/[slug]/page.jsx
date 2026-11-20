@@ -82,7 +82,7 @@ export default async function BlogPage({ params }) {
         name: "Study in latvia",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.studyinlatvia.in/logo.png",
+          url: "https://www.studyinlatvia.in/images/logos/logo.png",
         },
       },
       datePublished: blog.date,

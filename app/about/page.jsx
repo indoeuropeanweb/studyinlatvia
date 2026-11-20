@@ -205,7 +205,7 @@ const page = () => {
                 successful student placements, we have guided students through every stage of their
                 journey—from choosing the right university to securing visas and preparing for life abroad.<br />
                 Our experienced counsellors provide personalised guidance for students planning to pursue
-                Bachelor's, Master's, PhD, and other higher education programmes in Latvia and other leading
+                Bachelor's, Master's, PhD, and other higher education <Link className="font-semibold hover:underline" href="/study/programmes">programmes in Latvia</Link> and other leading
                 European destinations. We believe every student deserves expert support, clear information,
                 and confidence throughout the Latvia process.</p>
               <div className='mt-10'>

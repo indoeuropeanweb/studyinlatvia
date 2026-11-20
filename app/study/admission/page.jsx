@@ -207,7 +207,8 @@ const page = () => {
                 <h4 className="text-xl md:text-2xl font-roboto">Take the Next Step Towards Studying in Latvia</h4>
                 <p className="text-base font-roboto mt-3">With affordable education, internationally recognized universities, and a perfect environment,
                   Latvia gives excellent opportunities for students searching for a degree. Timely application and
-                  careful preparation can make the admission process straightforward and successful.</p>
+                  careful preparation can make the admission process straightforward and successful.
+                  </p>
                 </div>
                 <div className="mt-5">
                   <p className="text-base font-roboto mt-3"><Link className="font-semibold hover:underline" href='/study/scholarships'>Scholarships in Latvia</Link> Students can look for merit-based scholarships, discounts on tuition fees, and research funding to reduce the cost of studies in Latvia, subject to the eligibility criteria of universities.</p>

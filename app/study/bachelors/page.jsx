@@ -149,6 +149,7 @@ const page = () => {
           </ul>
           <p className='mt-3 font-inter text-base'>Some universities may also consider the Medium of Instruction (MOI) for eligible students,
             depending on their admission policies.</p>
+          <p className="mt-3 font-inter text-base">Students can also study the many <Link className='font-semibold hover:underline' href="/study/masters">Master Courses in Latvia</Link> to gain advanced qualifications and prepare for opportunities for an international career.</p>
         </div>
         <div className='mt-10'>
           <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Why Choose a Bachelor's Degree in Latvia?</h2>

@@ -234,7 +234,7 @@ const page = () => {
                 </ul>
                 <Image className="rounded-md" width={520} height={250} src="/images/contact/contact.webp" alt="Meet Our Experts" />
                 </div>
-                <p className='text-base text-inter mt-3 text-justify'>Our dedicated team works closely with students to simplify the study abroad process and help
+                <p className='text-base text-inter mt-3 text-justify'>Our dedicated team works closely with students to simplify the <Link className='font-semibold hover:underline' href="https://indoeuropean.in">study abroad process</Link> and help
                   them confidently prepare for their academic journey in Latvia.</p>
               </div>
              <div className='my-10 mx-5'>

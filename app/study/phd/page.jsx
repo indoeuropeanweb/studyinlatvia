@@ -150,6 +150,8 @@ const page = () => {
             <Link className='font-semibold hover:underline' href='/study/admission'>Admission requirements for PhD programs in Latvia</Link> vary between universities but generally require a recognized Master’s degree, academic transcripts, a research proposal and evidence of English language proficiency. 
             <br />
             Before applying, students need to check the university’s own entry requirements, find a suitable supervisor for their research and prepare the required documents. Proper planning can ease admission in the universities of Latvia and make a smooth transition to doctoral studies.
+            <br />
+            Understanding the <Link className='font-semibold hover:underline' href="/study/admission">admission process in Latvia University</Link> will help students planning higher education to simplify doctoral applications, meet the university requirements and secure admission in the right PhD program.
           </p>
         </div>
           <div className='mt-5 flex justify-end items-center'>

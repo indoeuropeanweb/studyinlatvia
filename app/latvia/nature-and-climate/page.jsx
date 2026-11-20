@@ -147,7 +147,7 @@ const page = () => {
             <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;<b>Winter Snow:</b> Typical December through February</li>
             <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;<b>Daylight:</b> Longer days in summer, shorter days in winter</li> */}
             </ul>
-            <p className='mt-3 text-base font-inter'>These natural surroundings provide students with excellent opportunities for relaxation, outdoor activities, and maintaining a healthy lifestyle.</p>
+            <p className='mt-3 text-base font-inter'>These natural surroundings provide students with excellent opportunities for relaxation, outdoor activities, and maintaining a healthy <Link className="font-semibold hover:underline" href='/latvia/life-style-and-character'>lifestyle in Latvia</Link>.</p>
         </div>
         <div className='mt-10'>
           <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Climate in Latvia</h2>

@@ -145,8 +145,7 @@ const page = () => {
             <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;CV/Resume (for selected programmes)</li>
             <li><IoIosArrowForward className='size-6 inline-block'/>&nbsp;Additional university-specific documents</li>
             </ul>
-             <p className='text-base font-inter mt-3'>Some universities may also accept the Medium of Instruction (MOI) in eligible cases, subject
-to admission requirements.</p>
+             <p className='text-base font-inter mt-3'>Some universities may also accept the Medium of Instruction (MOI) in eligible cases, subject to admission requirements.</p>
         </div>
                 <div className='mt-10'>
           <h2 className='text-xl md:text-2xl font-roboto text-[#5d5b5b]'>Why Choose a Master's Degree in Latvia?</h2>
@@ -163,6 +162,7 @@ to admission requirements.</p>
           <p className='text-base font-inter mt-5'>A Master's degree in Latvia provides students with advanced expertise, international exposure,
             and valuable professional skills that support long-term career success in today's global job
             market.</p>
+            <p className="text-base font-inter mt-5">A <Link className='font-semibold hover:underline' href="/study/phd">PhD course in Latvia</Link> is a specialized academic program with research guidance from experts and an opportunity for international academic growth for students who are looking for advanced research opportunities.</p>
         </div>
           <div className='mt-5 flex justify-end items-center'>
             <Link className='text-blue-500 hover:underline' href='/study/phd'>Read About PhD in Latvia&nbsp;<FaArrowRightLong className='size-4 inline-block'/></Link>
