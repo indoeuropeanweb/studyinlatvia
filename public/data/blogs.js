@@ -7725,13 +7725,32 @@ faqs: [
     },
     {
       type: "table",
-      headers: ["Program", "Average Tuition Fee"],
-      rows: [
-        ["Bachelor's Degree", "€2,500 – €6,000"],
-        ["Master's Degree", "€3,000 – €8,000"],
-        ["Engineering Programs", "€3,000 – €7,000"],
-        ["Business Programs", "€2,500 – €6,500"],
-        ["Medicine Programs", "€9,000 – €15,000"]
+      title: "Average Tuition Fees by Programme",
+      content: [
+        {
+          type: "row",
+          items: ["Program", "Average Tuition Fee"]
+        },
+        {
+          type: "row",
+          items: ["Bachelor's Degree", "€2,500 – €6,000"]
+        },
+        {
+          type: "row",
+          items: ["Master's Degree", "€3,000 – €8,000"]
+        },
+        {
+          type: "row",
+          items: ["Engineering Programs", "€3,000 – €7,000"]
+        },
+        {
+          type: "row",
+          items: ["Business Programs", "€2,500 – €6,500"]
+        },
+        {
+          type: "row",
+          items: ["Medicine Programs", "€9,000 – €15,000"]
+        }
       ]
     },
     {
@@ -8425,12 +8444,28 @@ faqs: [
     },
     {
       type: "table",
-      headers: ["Accommodation Type", "Monthly Cost"],
-      rows: [
-        ["University Dormitory", "€100 – €250"],
-        ["Shared Apartment", "€150 – €350"],
-        ["Private Apartment", "€300 – €700"],
-        ["Student Residence", "€200 – €500"]
+      title: "Monthly Accommodation Costs in Latvia",
+      content: [
+        {
+          type: "row",
+          items: ["Accommodation Type", "Monthly Cost"]
+        },
+        {
+          type: "row",
+          items: ["University Dormitory", "€100 – €250"]
+        },
+        {
+          type: "row",
+          items: ["Shared Apartment", "€150 – €350"]
+        },
+        {
+          type: "row",
+          items: ["Private Apartment", "€300 – €700"]
+        },
+        {
+          type: "row",
+          items: ["Student Residence", "€200 – €500"]
+        }
       ]
     },
     {
@@ -9057,6 +9092,956 @@ faqs: [
       question: "How long does Latvia's long-stay visa processing take?",
       answer:
         "The standard processing period is generally 15 days after submission of all required documents, but it can extend to 60 days if additional examination or information is required."
+    }
+  ]
+},
+{
+  id: 23,
+  title: "Bachelors in Latvia for Indian Students: Courses, Fees & Admission Guide 2027",
+  slug: "bachelors-in-latvia-for-indian-students-courses-fees-admission-guide-2027",
+  metaTitle: "Bachelors in Latvia for Indian Students 2027: Fees & Admission",
+  metaDescription: "Study bachelors in Latvia after 12th in 2027. Explore top universities, English-taught courses, tuition fees, scholarships, eligibility and admission requirements.",
+  image: "/images/blogs/bachelors-in-latvia-for-indian-students/bachelors-in-latvia-for-indian-students.webp",
+  keywords: [
+  "Bachelors in Latvia for Indian students",
+  "Study in Latvia 2027",
+  "Study in Latvia after 12th",
+  "Latvia universities for Indian students",
+  "Bachelor courses in Latvia",
+  "Latvia university admission 2027",
+  "Study in Latvia without IELTS",
+  "Latvia tuition fees for Indian students",
+  "Affordable universities in Latvia",
+  "English taught bachelor programmes in Latvia",
+  "Latvia student visa for Indian students",
+  "Scholarships in Latvia for Indian students",
+  "Cost of studying in Latvia",
+  "Undergraduate courses in Latvia",
+  "Part time jobs in Latvia for international students",
+  "Study in Europe after 12th",
+  "Latvia bachelor degree eligibility",
+  "Latvia admission requirements"
+  ],
+  category: "Latvia",
+  publishDate: "2026-12-10",
+  readingTime: "8 min read",
+  sections: [
+    {
+      type: "paragraph",
+      content: "Thinking about starting your international education journey right after Class 12? Studying abroad doesn't always have to mean choosing an expensive destination. If you're looking for quality European education, internationally recognised qualifications and a student-friendly environment, Latvia deserves a place on your list."
+    },
+    {
+      type: "paragraph",
+      content: "Located in Northern Europe, Latvia is becoming an interesting destination for Indian students who want to explore undergraduate education in Europe. From business and management to computer science, engineering and healthcare, Latvian universities offer a variety of academic opportunities, including English-taught programmes."
+    },
+    {
+      type: "paragraph",
+      content: "The best part? You can experience European student life without necessarily spending as much as you might in some of the more expensive study destinations."
+    },
+    {
+      type: "paragraph",
+      content: "So, if you're planning to pursue a Bachelors in Latvia for Indian Students in 2027, here's everything you should know about courses, universities, tuition fees, eligibility, scholarships and the admission process."
+    },
+    {
+      type: "heading",
+      content: "1. Why Are Indian Students Considering Latvia for Bachelor's Degrees?"
+    },
+    {
+      type: "paragraph",
+      content: "Choosing your bachelor's destination is a big decision. You want a country that offers good education, reasonable expenses and opportunities to grow beyond the classroom. Latvia brings several advantages to the table."
+    },
+    {
+      type: "subheading",
+      content: "English-Taught Study Programmes"
+    },
+    {
+      type: "paragraph",
+      content: "You don't necessarily need to study in Latvian to earn a degree. Several Latvian universities offer programmes in English, making them accessible to international students."
+    },
+    {
+      type: "subheading",
+      content: "Affordable European Education"
+    },
+    {
+      type: "paragraph",
+      content: "Compared with many popular Western European destinations, Latvia can be a more budget-conscious option for undergraduate studies."
+    },
+    {
+      type: "subheading",
+      content: "International Learning Environment"
+    },
+    {
+      type: "paragraph",
+      content: "You'll get opportunities to interact with students from different countries and experience different cultures."
+    },
+    {
+      type: "subheading",
+      content: "Practical Learning"
+    },
+    {
+      type: "paragraph",
+      content: "Many professional higher education programmes focus on practical knowledge, projects and industry-related skills."
+    },
+    {
+      type: "subheading",
+      content: "European Lifestyle"
+    },
+    {
+      type: "paragraph",
+      content: "From historic architecture and beautiful landscapes to modern student facilities, Latvia offers a unique combination of traditional European culture and contemporary living."
+    },
+    {
+      type: "heading",
+      content: "2. Which Bachelor's Courses Can You Study in Latvia After Class 12?"
+    },
+    {
+      type: "paragraph",
+      content: "One of the biggest advantages of choosing Latvia is the variety of academic fields available to international students. Here are some popular areas worth exploring:"
+    },
+    {
+      type: "subheading",
+      content: "Business Administration and Management"
+    },
+    {
+      type: "paragraph",
+      content: "Interested in entrepreneurship, marketing or running a business someday? Business-related bachelor's programmes can help you develop knowledge of management, finance, marketing and international business."
+    },
+    {
+      type: "subheading",
+      content: "Computer Science and Information Technology"
+    },
+    {
+      type: "paragraph",
+      content: "For students interested in technology, Latvia offers opportunities to explore computer science, software development, information technology and related subjects."
+    },
+    {
+      type: "subheading",
+      content: "Engineering"
+    },
+    {
+      type: "paragraph",
+      content: "Engineering programmes can be suitable for students who enjoy mathematics, science, technology and practical problem-solving."
+    },
+    {
+      type: "subheading",
+      content: "Healthcare and Medical Studies"
+    },
+    {
+      type: "paragraph",
+      content: "Students interested in healthcare can explore relevant undergraduate and professional study pathways. Admission requirements and programme duration depend on the chosen qualification."
+    },
+    {
+      type: "subheading",
+      content: "Tourism and Hospitality Management"
+    },
+    {
+      type: "paragraph",
+      content: "Latvia's international environment makes tourism and hospitality an interesting field for students interested in travel, customer experience and hotel management."
+    },
+    {
+      type: "subheading",
+      content: "Communication and Humanities"
+    },
+    {
+      type: "paragraph",
+      content: "Students interested in languages, media, communication and social sciences can also explore relevant bachelor's programmes."
+    },
+    {
+      type: "paragraph",
+      content: "Quick tip: Don't select a course just because it sounds popular. Check its curriculum, internship opportunities, career relevance and eligibility before applying."
+    },
+    {
+      type: "heading",
+      content: "3. Best Universities in Latvia to Explore for Bachelor's Studies"
+    },
+    {
+      type: "paragraph",
+      content: "Wondering where to apply? Here are some Latvian higher education institutions worth exploring."
+    },
+    {
+      type: "subheading",
+      content: "1. University of Latvia"
+    },
+    {
+      type: "paragraph",
+      content: "One of the country's established universities, it offers academic programmes across multiple disciplines, including humanities, social sciences and natural sciences."
+    },
+    {
+      type: "subheading",
+      content: "2. Riga Technical University"
+    },
+    {
+      type: "paragraph",
+      content: "A strong option for students interested in engineering, technology, architecture and technical education."
+    },
+    {
+      type: "subheading",
+      content: "3. Turiba University"
+    },
+    {
+      type: "paragraph",
+      content: "Known for its professionally oriented education, Turiba offers study opportunities in areas such as business, tourism and communication."
+    },
+    {
+      type: "subheading",
+      content: "4. RISEBA University of Applied Sciences"
+    },
+    {
+      type: "paragraph",
+      content: "Students interested in business, management, media and creative industries can explore its study options."
+    },
+    {
+      type: "subheading",
+      content: "5. Latvia University of Life Sciences and Technologies"
+    },
+    {
+      type: "paragraph",
+      content: "An option for students interested in agriculture, engineering, environmental sciences and related fields."
+    },
+    {
+      type: "subheading",
+      content: "6. BA School of Business and Finance"
+    },
+    {
+      type: "paragraph",
+      content: "Students looking towards business, finance and management-related education can explore its available programmes."
+    },
+    {
+      type: "paragraph",
+      content: "Before applying, check whether your preferred course is available in English and open to international applicants for the 2027 intake. Programme availability, tuition fees and admission requirements can change."
+    },
+    {
+      type: "heading",
+      content: "4. How Much Does a Bachelor's Degree in Latvia Cost?"
+    },
+    {
+      type: "paragraph",
+      content: "Let's talk about something every student and parent wants to know: the budget! Latvia is often considered an affordable European study destination, although the actual cost depends on the university, course and lifestyle."
+    },
+    {
+      type: "subheading",
+      content: "Estimated Tuition Fees"
+    },
+    {
+      type: "table",
+      title: "Approximate Annual Tuition Fees in Latvia",
+      content: [
+        {
+          type: "row",
+          items: ["Study Area", "Approx. Annual Tuition"]
+        },
+        {
+          type: "row",
+          items: ["Business and Management", "€2,000–€6,000"]
+        },
+        {
+          type: "row",
+          items: ["Computer Science", "€1,800–€3,800"]
+        },
+        {
+          type: "row",
+          items: ["Engineering", "€2,700–€3,500"]
+        },
+        {
+          type: "row",
+          items: ["Healthcare and Medicine", "€8,000–€15,000"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "These are indicative ranges, not fixed fees for every university or programme."
+    },
+    {
+      type: "subheading",
+      content: "Monthly Living Expenses"
+    },
+    {
+      type: "paragraph",
+      content: "Students should also plan for accommodation, food, transportation and personal expenses. A general estimate is around €450–€700 per month, depending on the city and lifestyle."
+    },
+    {
+      type: "paragraph",
+      content: "For Indian students, the overall budget should include tuition fees, accommodation, food, insurance, travel, visa-related expenses and an emergency fund."
+    },
+    {
+      type: "paragraph",
+      content: "Planning early can make your study abroad budget much easier to manage."
+    },
+    {
+      type: "heading",
+      content: "5. What Are the Eligibility Requirements for Indian Students?"
+    },
+    {
+      type: "paragraph",
+      content: "Before applying for a bachelor's programme in Latvia, make sure you meet the university's academic and language requirements. Here are the usual eligibility considerations:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "Class 12 Qualification:",
+          description: "Students must have completed their higher secondary education from a recognised board."
+        },
+        {
+          title: "Academic Performance:",
+          description: "Required marks depend on the university and selected course."
+        },
+        {
+          title: "English Language Proficiency:",
+          description: "Universities may ask for IELTS, TOEFL or other accepted proof of English proficiency. Some institutions may conduct their own assessment."
+        },
+        {
+          title: "Subject Requirements:",
+          description: "Certain programmes may require previous studies in specific subjects, such as Mathematics, Physics, Biology or Chemistry."
+        },
+        {
+          title: "Additional Assessments:",
+          description: "Some universities may conduct entrance examinations or interviews."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Remember, admission requirements are not identical across all Latvian universities. Always check the specific programme's eligibility criteria before submitting your application."
+    },
+    {
+      type: "heading",
+      content: "6. What Documents Do You Need to Apply?"
+    },
+    {
+      type: "paragraph",
+      content: "Getting your documents ready early can save you from last-minute admission stress. Indian students generally need:"
+    },
+    {
+      type: "list",
+      items: [
+        "Valid passport.",
+        "Class 10 marksheet and certificate.",
+        "Class 12 marksheet and certificate.",
+        "English language proficiency proof, if required.",
+        "Updated CV, if requested.",
+        "Statement of Purpose, if required.",
+        "Passport-size photographs.",
+        "Academic transcripts and certified translations, where applicable.",
+        "University application form.",
+        "Any additional documents requested by the institution."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Some universities may also require document attestation, academic qualification recognition or additional verification."
+    },
+    {
+      type: "heading",
+      content: "7. How to Apply for a Bachelor's Degree in Latvia?"
+    },
+    {
+      type: "paragraph",
+      content: "The application process becomes easier when you follow a proper sequence."
+    },
+    {
+      type: "subheading",
+      content: "Step 1: Choose Your Course"
+    },
+    {
+      type: "paragraph",
+      content: "Start by identifying your preferred subject, career goals and academic interests."
+    },
+    {
+      type: "subheading",
+      content: "Step 2: Shortlist Universities"
+    },
+    {
+      type: "paragraph",
+      content: "Compare universities based on course structure, tuition fees, teaching language and admission requirements."
+    },
+    {
+      type: "subheading",
+      content: "Step 3: Prepare Your Documents"
+    },
+    {
+      type: "paragraph",
+      content: "Arrange your academic certificates, passport, English proficiency documents and other required paperwork."
+    },
+    {
+      type: "subheading",
+      content: "Step 4: Submit Your Application"
+    },
+    {
+      type: "paragraph",
+      content: "Apply through the university's official application system and pay the application fee, if applicable."
+    },
+    {
+      type: "subheading",
+      content: "Step 5: Complete the Admission Process"
+    },
+    {
+      type: "paragraph",
+      content: "The university may review your qualifications and request an interview, examination or additional documents."
+    },
+    {
+      type: "subheading",
+      content: "Step 6: Receive Your Offer Letter"
+    },
+    {
+      type: "paragraph",
+      content: "After successfully meeting the admission requirements, you'll receive an admission decision and further instructions."
+    },
+    {
+      type: "subheading",
+      content: "Step 7: Arrange Your Student Visa or Residence Permit"
+    },
+    {
+      type: "paragraph",
+      content: "Follow the university's instructions for the relevant immigration process and prepare the required documents."
+    },
+    {
+      type: "subheading",
+      content: "Step 8: Prepare for Departure"
+    },
+    {
+      type: "paragraph",
+      content: "Once your immigration formalities are complete, arrange accommodation, travel and other essentials for your move to Latvia."
+    },
+    {
+      type: "heading",
+      content: "8. Can Indian Students Work While Studying in Latvia?"
+    },
+    {
+      type: "paragraph",
+      content: "Yes! International students enrolled in full-time bachelor's programmes in Latvia can generally work up to 20 hours per week during their studies, subject to applicable rules."
+    },
+    {
+      type: "paragraph",
+      content: "This gives students an opportunity to gain international work experience, develop professional skills and earn some additional income."
+    },
+    {
+      type: "paragraph",
+      content: "However, balancing employment and academics is important. Your primary focus should remain on completing your degree successfully."
+    },
+    {
+      type: "paragraph",
+      content: "Also, don't plan your entire education budget around part-time earnings. Finding a job is not guaranteed, and income may not cover all your expenses."
+    },
+    {
+      type: "heading",
+      content: "9. Are Scholarships Available for Bachelor's Students in Latvia?"
+    },
+    {
+      type: "paragraph",
+      content: "Yes, scholarship opportunities are available, but students should understand the eligibility conditions."
+    },
+    {
+      type: "paragraph",
+      content: "The Latvian State Scholarship is one option for international students. For bachelor's-level applicants, eligibility generally requires completion of at least one academic year at a higher education institution."
+    },
+    {
+      type: "paragraph",
+      content: "The published scholarship amount for bachelor's students is €500 per month, starting from the second year, subject to the applicable scholarship conditions."
+    },
+    {
+      type: "paragraph",
+      content: "Apart from this, students can check individual university scholarships, tuition discounts and other funding opportunities."
+    },
+    {
+      type: "paragraph",
+      content: "Don't assume that every scholarship is available to fresh Class 12 graduates. Always check the eligibility criteria, application deadlines and funding conditions."
+    },
+    {
+      type: "heading",
+      content: "10. Why Should You Start Planning for the 2027 Intake Early?"
+    },
+    {
+      type: "paragraph",
+      content: "Applying to a European university involves more than simply filling out an online form. You need enough time to shortlist programmes, arrange documents, complete admission formalities and prepare your visa or residence permit application."
+    },
+    {
+      type: "paragraph",
+      content: "Starting early can help you:"
+    },
+    {
+      type: "list",
+      items: [
+        "Explore more university and course options.",
+        "Compare tuition fees and living expenses.",
+        "Prepare for English language assessments.",
+        "Avoid document-related delays.",
+        "Understand scholarship opportunities.",
+        "Complete admission and immigration formalities on time."
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "A little preparation today can make your international education journey much smoother tomorrow."
+    },
+    {
+      type: "heading",
+      content: "Final Thoughts: Is Latvia Worth Considering for Your Bachelor's Degree?"
+    },
+    {
+      type: "paragraph",
+      content: "If you're looking for an opportunity to experience European education after Class 12, Latvia is definitely worth exploring."
+    },
+    {
+      type: "paragraph",
+      content: "With English-taught programmes, different academic specialisations, comparatively manageable living expenses and an international student environment, the country offers an interesting option for Indian undergraduate applicants."
+    }
+  ],
+  faqs: [
+  {
+    question: "Can I study in Latvia after completing my 12th in India?",
+    answer: "Absolutely! If you have completed Class 12 from a recognised Indian board, you can apply for a bachelor's degree in Latvia. Just make sure you meet the academic and English language requirements of your preferred university."
+  },
+  {
+    question: "How much does a bachelor's degree in Latvia cost for Indian students?",
+    answer: "Latvia can be a budget-friendly option for students planning to study in Europe. Annual tuition fees for business, engineering and computer science courses generally range between €1,800 and €6,000. Medical and healthcare programmes can be more expensive, costing around €8,000 to €15,000 per year."
+  },
+  {
+    question: "Which universities in Latvia are good for Indian students?",
+    answer: "Indian students can explore universities such as the University of Latvia, Riga Technical University, Turiba University, RISEBA University of Applied Sciences and Latvia University of Life Sciences and Technologies. The right university for you will depend on your academic interests, budget and career plans."
+  },
+  {
+    question: "Which courses can I study in Latvia after 12th?",
+    answer: "Whether you come from a science, commerce or humanities background, Latvia offers a variety of study options. Popular choices include Business Management, Computer Science, Engineering, Information Technology, Tourism and Hospitality Management, and Healthcare-related programmes."
+  },
+  {
+    question: "Can I study in Latvia without IELTS?",
+    answer: "Yes, it may be possible. Some Latvian universities accept alternative proof of English proficiency or conduct their own English language assessments. However, it's always a good idea to check your chosen university's requirements before applying."
+  },
+  {
+    question: "How many marks do I need in Class 12 to study in Latvia?",
+    answer: "There is no single minimum percentage requirement for all universities in Latvia. Your eligibility depends on your Class 12 marks, subjects and the programme you wish to pursue. Some universities may also ask you to attend an admission interview or take an entrance test."
+  },
+  {
+    question: "Is Latvia expensive for Indian students?",
+    answer: "Compared to many Western European study destinations, Latvia can be relatively affordable. You can expect to spend around €450 to €700 per month on accommodation, food, transportation and other daily expenses. Your actual expenses will largely depend on where you live and how you manage your budget."
+  },
+  {
+    question: "Can I earn money while studying in Latvia?",
+    answer: "Yes, international bachelor's students can generally work up to 20 hours per week during their studies, subject to applicable regulations. Part-time work can help you manage some of your daily expenses and gain valuable experience. However, it's better not to depend entirely on part-time earnings to fund your education."
+  },
+  {
+    question: "Can Indian students get scholarships in Latvia?",
+    answer: "Yes, Indian students can explore university-specific scholarships, tuition fee discounts and Latvian State Scholarships. However, fresh Class 12 graduates should note that the state scholarship generally requires applicants to have completed at least one academic year of higher education. Always check the latest eligibility conditions before applying."
+  },
+  {
+    question: "When should I start applying for the 2027 intake in Latvia?",
+    answer: "If you're planning to study in Latvia in 2027, it's a good idea to start preparing several months before your preferred intake. This gives you enough time to compare universities, arrange documents, prepare for English language assessments and complete your admission and visa formalities without unnecessary last-minute stress."
+  }
+]
+},
+{
+  id: 24,
+  title: "Study in Latvia After 12th for Indian Students: 7 Things to Know in 2027",
+  slug: "study-in-latvia-after-12th-for-indian-students-7-things-to-know-in-2027",
+  metaTitle: "Study in Latvia After 12th for Indian Students 2027",
+  metaDescription: "Planning to study in Latvia after 12th in 2027? Explore courses, top universities, eligibility, IELTS alternatives, tuition fees, scholarships and student visa requirements.",
+  image: "/images/blogs/study-in-latvia-after-12th-for-indian-students/study-in-latvia-after-12th-for-indian-students.webp",
+  keywords: [
+    "Study in Latvia After 12th for Indian Students",
+    "Study in Latvia 2027",
+    "Study in Latvia after 12th",
+    "Latvia universities for Indian students",
+    "Bachelor courses in Latvia",
+    "Latvia admission 2027",
+    "Study in Latvia without IELTS",
+    "Cost of studying in Latvia",
+    "Latvia tuition fees for Indian students",
+    "Top universities in Latvia",
+    "Latvia scholarships for Indian students",
+    "Latvia student visa requirements",
+    "Study in Latvia after 12th Science",
+    "Study in Latvia after 12th Commerce",
+    "Study in Latvia after 12th Arts",
+    "Part time jobs in Latvia for international students",
+    "Latvia post study work opportunities",
+    "Study abroad consultants for Latvia"
+  ],
+  category: "Latvia",
+  publishDate: "2026-12-12",
+  readingTime: "7 min read",
+  sections: [
+    {
+      type: "paragraph",
+      content: "Thinking about studying in Europe after Class 12? Latvia could be an interesting option for Indian students who want an international degree, a welcoming student environment and access to European opportunities. With English-taught programmes, diverse universities and several undergraduate course options, Study in Latvia After 12th for Indian Students is worth exploring in 2027."
+    },
+    {
+      type: "paragraph",
+      content: "Whether you come from Science, Commerce or Arts, you can find programmes that match your academic background and career plans. But before applying, it is important to understand the admission process, eligibility, tuition fees, scholarships and student visa requirements."
+    },
+    {
+      type: "paragraph",
+      content: "Let's look at the seven things you should know before choosing Latvia for your undergraduate studies."
+    },
+    {
+      type: "heading",
+      content: "1. Why Choose Latvia After Class 12 in 2027?"
+    },
+    {
+      type: "paragraph",
+      content: "Latvia offers a European learning environment with universities providing programmes in fields such as business, engineering, information technology, healthcare and social sciences."
+    },
+    {
+      type: "paragraph",
+      content: "Here are a few reasons Indian students consider Latvia:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "English-taught programmes:",
+          description: "Several universities offer undergraduate courses in English."
+        },
+        {
+          title: "International exposure:",
+          description: "You can study alongside students from different countries."
+        },
+        {
+          title: "Different course options:",
+          description: "Choose from business, IT, engineering, tourism and other disciplines."
+        },
+        {
+          title: "European lifestyle:",
+          description: "Experience a new culture while studying in a European country."
+        },
+        {
+          title: "Career development:",
+          description: "Build academic knowledge and international experience for future opportunities."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "For students comparing European destinations, Latvia can be an option worth considering, particularly when course fees and living expenses are important factors."
+    },
+    {
+      type: "heading",
+      content: "2. Which Courses Can You Study in Latvia After 12th?"
+    },
+    {
+      type: "paragraph",
+      content: "Your Class 12 stream plays an important role in selecting an undergraduate programme. Universities have different subject requirements, so check the eligibility criteria before applying."
+    },
+    {
+      type: "subheading",
+      content: "Study in Latvia After 12th Science"
+    },
+    {
+      type: "paragraph",
+      content: "Science students can explore programmes such as:"
+    },
+    {
+      type: "list",
+      items: [
+        "Computer Science and Information Technology",
+        "Engineering",
+        "Biotechnology",
+        "Environmental Science",
+        "Health-related programmes"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Some courses may require specific subjects, such as Mathematics, Physics, Chemistry or Biology."
+    },
+    {
+      type: "subheading",
+      content: "Study in Latvia After 12th Commerce"
+    },
+    {
+      type: "paragraph",
+      content: "Commerce students can consider:"
+    },
+    {
+      type: "list",
+      items: [
+        "Business Administration",
+        "Finance and Accounting",
+        "Economics",
+        "Marketing",
+        "International Business",
+        "Management"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "These programmes can help students develop business, financial and management skills."
+    },
+    {
+      type: "subheading",
+      content: "Study in Latvia After 12th Arts"
+    },
+    {
+      type: "paragraph",
+      content: "Students from an Arts or Humanities background may explore:"
+    },
+    {
+      type: "list",
+      items: [
+        "Communication Studies",
+        "Tourism and Hospitality",
+        "International Relations",
+        "Social Sciences",
+        "Media and Creative Industries"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Always check whether your chosen university accepts your previous subjects for the programme."
+    },
+    {
+      type: "heading",
+      content: "3. What Are the Top Universities in Latvia After 12th?"
+    },
+    {
+      type: "paragraph",
+      content: "Choosing the right university is just as important as choosing the country. While comparing the top universities in Latvia after 12th, consider course availability, tuition fees, teaching language, entry requirements and career opportunities."
+    },
+    {
+      type: "paragraph",
+      content: "Some Latvian institutions worth exploring include:"
+    },
+    {
+      type: "list",
+      items: [
+        {
+          title: "University of Latvia:",
+          description: "Offers programmes across several academic disciplines."
+        },
+        {
+          title: "Riga Technical University:",
+          description: "Known for technology, engineering and related fields."
+        },
+        {
+          title: "Riga Stradiņš University:",
+          description: "Offers programmes in health, social sciences and other areas."
+        },
+        {
+          title: "Latvia University of Life Sciences and Technologies:",
+          description: "Focuses on areas such as agriculture, food technology and related sciences."
+        },
+        {
+          title: "Turība University:",
+          description: "Offers programmes in business, tourism, communication and law."
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Not every institution offers every course at undergraduate level in English. Check the latest programme catalogue and admission requirements before shortlisting."
+    },
+    {
+      type: "heading",
+      content: "4. Can You Study in Latvia Without IELTS?"
+    },
+    {
+      type: "paragraph",
+      content: "Yes, some universities may accept students without IELTS, depending on their English-language admission policy."
+    },
+    {
+      type: "paragraph",
+      content: "Possible alternatives include:"
+    },
+    {
+      type: "list",
+      items: [
+        "Previous education in English, where accepted",
+        "A university-approved English proficiency certificate",
+        "An alternative English-language test",
+        "An interview or internal language assessment, if offered"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "However, studying in Latvia without IELTS does not mean that English-language proof is never required. Each university sets its own rules, so confirm the accepted alternatives directly with the admissions team."
+    },
+    {
+      type: "heading",
+      content: "5. What Is the Cost of Studying in Latvia After 12th?"
+    },
+    {
+      type: "paragraph",
+      content: "The cost of studying in Latvia after 12th depends on your university, programme and lifestyle. Your budget should include tuition fees, accommodation, food, transport, insurance and other personal expenses."
+    },
+    {
+      type: "table",
+      title: "Estimated Expenses for Studying in Latvia",
+      content: [
+        {
+          type: "row",
+          items: ["Expense", "Indicative Cost"]
+        },
+        {
+          type: "row",
+          items: ["Tuition fees", "Varies by university and course"]
+        },
+        {
+          type: "row",
+          items: ["Monthly living expenses", "Around €450–€700"]
+        },
+        {
+          type: "row",
+          items: ["Accommodation", "Depends on city and housing type"]
+        },
+        {
+          type: "row",
+          items: ["Food and transport", "Depends on personal spending"]
+        }
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "These are planning estimates, not fixed university fees or guaranteed living costs. Riga may have different expenses from smaller Latvian cities."
+    },
+    {
+      type: "paragraph",
+      content: "Before applying, calculate your complete first-year budget and check the latest fee structure on your chosen university's official website."
+    },
+    {
+      type: "heading",
+      content: "6. Are Scholarships Available in Latvia for Indian Students?"
+    },
+    {
+      type: "paragraph",
+      content: "Yes, students can explore scholarships in Latvia for Indian students, but availability depends on the scholarship provider, academic programme and eligibility conditions."
+    },
+    {
+      type: "paragraph",
+      content: "Some options to research include:"
+    },
+    {
+      type: "list",
+      items: [
+        "University-specific scholarships",
+        "Merit-based tuition fee reductions",
+        "Government-funded scholarship opportunities, where eligible",
+        "Other international education grants"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "Scholarships may have separate application deadlines and academic requirements. Some government scholarship schemes also have restrictions based on nationality, study level or previous academic experience."
+    },
+    {
+      type: "paragraph",
+      content: "Do not assume that every scholarship covers full tuition and living expenses. Read the latest terms carefully before including scholarship support in your budget."
+    },
+    {
+      type: "heading",
+      content: "7. What About Latvia Student Visa, Part-Time Work and Post-Study Opportunities?"
+    },
+    {
+      type: "paragraph",
+      content: "After receiving an admission offer, international students must follow the applicable residence permit and student visa process."
+    },
+    {
+      type: "subheading",
+      content: "Latvia Student Visa Requirements"
+    },
+    {
+      type: "paragraph",
+      content: "Depending on your circumstances and the current procedure, you may need documents such as:"
+    },
+    {
+      type: "list",
+      items: [
+        "Valid passport",
+        "University admission or study agreement",
+        "Proof of sufficient financial resources",
+        "Accommodation details",
+        "Health insurance",
+        "Academic certificates and transcripts",
+        "Required application forms and supporting documents"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "The exact document list and process can change. Follow the latest instructions from the Latvian authorities and the relevant Latvian diplomatic mission."
+    },
+    {
+      type: "subheading",
+      content: "Part-Time Work Opportunities in Latvia"
+    },
+    {
+      type: "paragraph",
+      content: "International students may be allowed to work alongside their studies, subject to the conditions attached to their residence status and applicable rules."
+    },
+    {
+      type: "paragraph",
+      content: "Part-time opportunities may be available in areas such as hospitality, retail, customer service and student-support roles. However, finding a job is not guaranteed, and students should not depend on part-time income to cover all their expenses."
+    },
+    {
+      type: "subheading",
+      content: "Post-Study Work Opportunities"
+    },
+    {
+      type: "paragraph",
+      content: "After graduation, students may explore opportunities to continue their professional journey in Latvia or elsewhere in Europe. The possibility of staying after studies depends on the residence permit rules, employment situation and eligibility conditions in force at that time."
+    },
+    {
+      type: "paragraph",
+      content: "Check official immigration guidance before making long-term plans."
+    },
+    {
+      type: "heading",
+      content: "How Can Study Abroad Consultants Help You Apply to Latvia?"
+    },
+    {
+      type: "paragraph",
+      content: "Applying to a university abroad involves more than selecting a course. You need to shortlist suitable universities, understand admission requirements, prepare documents and follow the visa process."
+    },
+    {
+      type: "paragraph",
+      content: "Experienced study abroad consultants can help you with:"
+    },
+    {
+      type: "list",
+      items: [
+        "Course and university shortlisting",
+        "Eligibility assessment",
+        "Application and document preparation",
+        "Understanding tuition fees and scholarship options",
+        "Guidance on the student visa process"
+      ]
+    },
+    {
+      type: "paragraph",
+      content: "A reliable Latvia consultant should explain the process clearly, provide realistic information and help you understand your options without making unrealistic promises."
+    },
+    {
+      type: "heading",
+      content: "Final Thoughts"
+    },
+    {
+      type: "paragraph",
+      content: "Choosing to study in Latvia after Class 12 can be a valuable step towards an international education. From business and technology to social sciences and engineering, Indian students can explore different undergraduate pathways in 2027."
+    },
+    {
+      type: "paragraph",
+      content: "The key is to select a course that matches your academic background, compare universities carefully and prepare your finances and documents in advance. With the right research and guidance, you can make a more confident decision about your study-abroad journey."
+    }
+  ],
+  faqs: [
+    {
+      question: "1. Can Indian students study in Latvia after 12th?",
+      answer: "Yes. Indian students can apply for undergraduate programmes in Latvia after completing Class 12, provided they meet the university's academic, language and other admission requirements."
+    },
+    {
+      question: "2. Is IELTS compulsory to study in Latvia?",
+      answer: "Not always. Some universities accept alternative English-language proof or assessments. Requirements vary by institution and programme."
+    },
+    {
+      question: "3. What is the cost of studying in Latvia after 12th?",
+      answer: "The total cost depends on the course, university, accommodation and lifestyle. Students should check official tuition fees and prepare a separate budget for monthly living expenses."
+    },
+    {
+      question: "4. Are scholarships available for Indian students in Latvia?",
+      answer: "Yes, eligible students can explore university scholarships and selected government-funded opportunities. Availability and eligibility conditions vary each year."
+    },
+    {
+      question: "5. Can international students work while studying in Latvia?",
+      answer: "International students may be permitted to work subject to applicable immigration rules and residence permit conditions. Students should verify the current rules before accepting employment."
     }
   ]
 }

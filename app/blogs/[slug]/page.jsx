@@ -216,21 +216,79 @@ export default async function BlogPage({ params }) {
           );
         }
 
+        if (section.type === "table") {
+          return (
+            <div key={index} className="my-5">
+              {section.title && (
+                <h3 className="mb-4 text-xl font-semibold text-gray-900 font-inter">
+                  {section.title}
+                </h3>
+              )}
+
+              <div className="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+                <table className="w-full border-collapse text-left font-inter">
+                  <tbody>
+                    {section.content.map((row, rowIndex) => (
+                      <tr
+                        key={rowIndex}
+                        className={
+                          rowIndex === 0
+                            ? "bg-primary text-white"
+                            : rowIndex % 2 === 0
+                            ? "bg-primary/5"
+                            : "bg-white"
+                        }
+                      >
+                        {row.items.map((item, cellIndex) => {
+                          const Cell = rowIndex === 0 ? "th" : "td";
+
+                          return (
+                            <Cell
+                              key={cellIndex}
+                              className="border-b border-gray-200 px-5 py-4 text-sm leading-6"
+                            >
+                              {item}
+                            </Cell>
+                          );
+                        })}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          );
+        }
+
       if (section.type === "list") {
         return (
           <ul
             key={index}
-            className="mt-5 space-y-3 rounded-2xl bg-[#048D4E]/5 p-5"
+            className="mt-5 space-y-3 rounded-2xl bg-primary/5 p-5"
           >
             {section.items.map((item, itemIndex) => (
               <li
                 key={itemIndex}
                 className="flex items-start gap-3 text-gray-700 font-inter"
               >
-                <span className="mt-2 h-2 w-2 rounded-full bg-[#FFB81C]" />
+                <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-primary" />
 
                 <span className="leading-7">
-                  {item}
+                  {typeof item === "string" ? (
+                    item
+                  ) : (
+                    <>
+                      {item.title && (
+                        <strong className="font-semibold text-gray-900">
+                          {item.title}
+                        </strong>
+                      )}
+
+                      {item.description && (
+                        <span> {item.description}</span>
+                      )}
+                    </>
+                  )}
                 </span>
               </li>
             ))}
